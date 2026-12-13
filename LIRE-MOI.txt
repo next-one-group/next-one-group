@@ -1,4 +1,4 @@
-NEXT ONE GROUP — V5.2 / GITHUB PAGES
+NEXT ONE GROUP — V5.4 / GITHUB PAGES
 
 139 pages HTML, 3 langues, 6 branches. Le design V5 est inchangé.
 Adresse de l’établissement fournie par le propriétaire ; hébergeur prévu : GitHub Pages.
@@ -17,5 +17,5 @@ IMPORTANT
 GitHub Pages interdit son utilisation comme hébergement gratuit pour exploiter une entreprise en ligne, un commerce électronique ou un site principalement destiné aux transactions commerciales ou au SaaS. Vérifier l'admissibilité de ce site vitrine avant publication ; utiliser un hébergement adapté aux entreprises si nécessaire.
 https://docs.github.com/fr/site-policy/github-terms/github-terms-for-additional-products-and-features
 GitHub Pages n'applique pas les règles Apache .htaccess. Elles sont retirées de cette édition ; la politique CSP intégrée aux pages reste présente. Aucun audit de sécurité professionnel ni test en production n'a été effectué.
-Confirmer le téléphone professionnel et les mentions de contact de l'hébergeur, ainsi que les durées de conservation et autres obligations légales avant publication. Le formulaire POST utilise FormSubmit.co (service externe). Avant publication, vérifier les conditions et le traitement des données du prestataire. Après publication, envoyer un message de test non sensible, cliquer sur le lien d’activation reçu à ceo.nextone@gmail.com puis refaire un test. Aucun mot de passe ni clé Gmail n’est intégré. La vérification anti-spam est conservée. Ne pas publier avant validation de la réception. Le consentement local (acceptation/refus) expire après six mois ; seul le thème autorisé est mémorisé.
+Confirmer le téléphone professionnel et les mentions de contact de l'hébergeur, ainsi que les durées de conservation et autres obligations légales avant publication. Le formulaire POST utilise Formspree (service externe) : https://formspree.io/f/mjyrwoel. Vérifier les conditions et le traitement des données du prestataire, puis vérifier dans le tableau de bord Formspree que les notifications sont activées pour ceo.nextone@gmail.com. Après publication, envoyer un message de test non sensible et contrôler la réception dans le tableau de bord et Gmail. Aucun mot de passe ni clé Gmail n’est intégré. La vérification anti-spam est conservée. Ne pas publier avant validation de la réception. Le consentement local (acceptation/refus) expire après six mois ; seul le thème autorisé est mémorisé.
 Les six branches sont des univers de services et non des entités juridiques distinctes.
